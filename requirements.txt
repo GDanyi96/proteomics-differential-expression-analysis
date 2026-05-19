@@ -1,0 +1,8 @@
+gprofiler-official
+matplotlib
+numpy
+pandas
+plotly
+seaborn
+statsmodels
+jupyter
